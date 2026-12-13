@@ -15,3 +15,25 @@ div.homepage {
     margin: 0 auto;
     text-align: center;
 }
+
+ul {
+    list-style: none;
+}
+
+li.first-recipe {
+    background-color: #6C5B7B;
+    padding: 10px;
+    margin: 5px 50px;
+}
+
+li.second-recipe {
+    background-color: #C06C84;
+    padding: 10px;
+    margin: 5px 50px;
+}
+
+li.third-recipe {
+    background-color: #F67280;
+    padding: 10px;
+    margin: 5px 50px;
+}
