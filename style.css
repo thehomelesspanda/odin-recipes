@@ -13,7 +13,7 @@ body {
 }
 
 div.homepage, 
-div.cottage-pie {
+.cottage-pie {
     width: 100%;
     color: white;
     background-color: #355C7D;
@@ -37,7 +37,8 @@ ul {
     display: flex;
 }
 
-li.first-recipe {
+li.first-recipe,
+.ingredients {
     background-color: #6C5B7B;
 }
 
