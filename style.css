@@ -13,7 +13,8 @@ body {
 }
 
 div.homepage, 
-.cottage-pie {
+.cottage-pie,
+.slop {
     width: 100%;
     color: white;
     background-color: #355C7D;
@@ -47,7 +48,8 @@ li.second-recipe,
     background-color: #C06C84;
 }
 
-li.third-recipe {
+li.third-recipe,
+.home-link {
     background-color: #F67280;
 }
 
