@@ -10,6 +10,7 @@ img {
 body {
     font-family: "URW Gothic", sans-serif;
     background-color: #F8B195;
+    color: #FFFFFF;
 }
 
 div.homepage, 
@@ -17,7 +18,6 @@ div.homepage,
 .slop,
 .pierogie-poutine {
     width: 100%;
-    color: white;
     background-color: #355C7D;
     padding: 30px;
     margin: 5px auto;
@@ -57,12 +57,6 @@ li.third-recipe,
 .home-link {
     background-color: #F67280;
 }
-
-.ingredients,
-.instructions {
-    color: #FFFFFF;
-}
-
 
 a:link {
     color: #ffffff;
