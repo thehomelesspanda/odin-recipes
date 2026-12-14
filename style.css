@@ -41,3 +41,11 @@ li.second-recipe {
 li.third-recipe {
     background-color: #F67280;
 }
+
+a:link {
+    color: #ffffff;
+}
+
+a:visited {
+    color: #FFD166;
+}
