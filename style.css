@@ -22,9 +22,7 @@ ul {
     margin: 0;
 }
 
-li.first-recipe,
-li.second-recipe,
-li.third-recipe {
+.recipe {
     width: 800px;
     margin: 5px auto;
     padding: 10px;
