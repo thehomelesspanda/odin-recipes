@@ -8,12 +8,14 @@ body {
 }
 
 div.homepage {
-    width: 800px;
+    /*width: 800px;*/
     color: white;
     background-color: #355C7D;
     padding: 30px;
     margin: 5px auto;
     text-align: center;
+    display: flex;
+    flex-direction: column;
 }
 
 ul {
@@ -23,9 +25,10 @@ ul {
 }
 
 .recipe {
-    width: 800px;
+    /*width: 800px;*/
     margin: 5px auto;
     padding: 10px;
+    display: flex;
 }
 
 li.first-recipe {
