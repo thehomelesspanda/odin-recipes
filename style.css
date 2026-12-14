@@ -32,6 +32,11 @@ ul {
     margin: 0;
 }
 
+.ingredients ul {
+    list-style: none;
+    padding: 0 0 0 40px;
+}
+
 .recipe,
 .ingredients,
 .instructions,
