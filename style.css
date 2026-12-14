@@ -66,7 +66,7 @@ li.third-recipe,
 h3,
 h4, 
 p,
-ul,
+ul.ingredients,
 ol {
     margin: 10px;
 }
