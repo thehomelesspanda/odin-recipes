@@ -58,11 +58,12 @@ li.third-recipe,
     background-color: #F67280;
 }
 
-h1, 
+h3,
+h4, 
 p,
 ul,
 ol {
-    margin: 0;
+    margin: 10px;
 }
 
 a:link {
