@@ -32,11 +32,15 @@ ul {
     margin: 0;
 }
 
-.recipe {
+.recipe,
+.ingredients,
+.instructions,
+.home-link {
     width: 100%;
     margin: 5px auto;
     padding: 10px;
     display: flex;
+    flex-direction: column;
 }
 
 li.first-recipe,
@@ -53,6 +57,12 @@ li.third-recipe,
 .home-link {
     background-color: #F67280;
 }
+
+.ingredients,
+.instructions {
+    color: #FFFFFF;
+}
+
 
 a:link {
     color: #ffffff;
