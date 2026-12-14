@@ -12,33 +12,32 @@ div.homepage {
     color: white;
     background-color: #355C7D;
     padding: 30px;
-    margin: 0 auto;
+    margin: 5px auto;
     text-align: center;
 }
 
 ul {
     list-style: none;
     padding: 0;
+    margin: 0;
 }
 
 li.first-recipe,
 li.second-recipe,
 li.third-recipe {
     width: 800px;
-    margin: 0 auto;
+    margin: 5px auto;
+    padding: 10px;
 }
 
 li.first-recipe {
     background-color: #6C5B7B;
-    padding: 10px;
 }
 
 li.second-recipe {
     background-color: #C06C84;
-    padding: 10px;
 }
 
 li.third-recipe {
     background-color: #F67280;
-    padding: 10px;
 }
